@@ -1,8 +1,8 @@
 # MiniBanco .NET - Motor de Gestão de Contas Bancárias
 
-**Desenvolvedor(a):** [Seu Nome Completo]  
+**Desenvolvedor(a):** [Marcos T. Custodio]  
 **Curso / Módulo:** Desenvolvedor Back-End .NET [T2] - Módulo 2 (Semana 07)  
-**Vídeo de Apresentação:** [Cole aqui o link do Google Drive ou YouTube após gravar]
+**Vídeo de Apresentação:** [Quando eu gravar o vído insiro o link do drive aqui]
 
 ---
 
