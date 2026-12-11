@@ -1,8 +1,8 @@
 # MiniBanco .NET - Motor de Gestão de Contas Bancárias
 
-**Desenvolvedor(a):** [Marcos T. Custódio]  
+**Desenvolvedor(a):** [Seu Nome Completo]  
 **Curso / Módulo:** Desenvolvedor Back-End .NET [T2] - Módulo 2 (Semana 07)  
-**Vídeo de Apresentação:** [ainda não executei o vídeo, vou colar o link do drive aqui posteriormente]
+**Vídeo de Apresentação:** [Cole aqui o link do Google Drive ou YouTube após gravar]
 
 ---
 
@@ -24,7 +24,7 @@ O **MiniBanco.ConsoleApp** é uma aplicação de console desenvolvida em C# (.NE
 - **Classificação:** 90% a 100% (*Conta Saudável*) | 60% a 89% (*Conta em Atenção*) | 0% a 59% (*Conta em Risco*).
 
 ## 4. Estrutura da Solução
-text
+```text
 minibanco-dotnet/
 ├── src/
 │   └── MiniBanco.ConsoleApp/
@@ -42,17 +42,23 @@ minibanco-dotnet/
 │       └── Program.cs
 ├── .gitignore
 └── README.md
+```
+
 ## 5. Como Executar o Projeto
 **Pré-requisitos:** Ter o [.NET SDK](https://dotnet.microsoft.com/download) instalado na máquina.
+
 1. Clone este repositório:
-bash
-git clone https://github.com/SEU-USUARIO/minibanco-dotnet.git
+   ```bash
+   git clone [https://github.com/SEU-USUARIO/minibanco-dotnet.git](https://github.com/SEU-USUARIO/minibanco-dotnet.git)
+   ```
 2. Acesse a pasta do projeto:
-bash
-cd minibanco-dotnet
+   ```bash
+   cd minibanco-dotnet
+   ```
 3. Execute a aplicação via terminal:
-bash
-dotnet run --project src/MiniBanco.ConsoleApp
+   ```bash
+   dotnet run --project src/MiniBanco.ConsoleApp
+   ```
 
 ## 6. Limitações e Melhorias Futuras
 - **Persistência em Memória:** Os dados das contas e transações ficam armazenados apenas na memória (`List<T>`) durante a execução e são apagados ao encerrar o programa. Como melhoria futura, pode-se implementar gravação em arquivos JSON/CSV ou integração com banco de dados relacional.
